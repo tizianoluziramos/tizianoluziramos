@@ -10,31 +10,6 @@
   </a>
 </p>
 
----
-
-### 🧠 About Me
-
-- 🔍 I research topics in **cybersecurity**, **embedded systems**, and **custom operating system development**.
-- 🧰 I work with **Node.js**, **TypeScript**, **C++**, **Bash**, and more.
-- 🛠️ I'm passionate about **reverse engineering**, **secure development**, **low-level projects**, and **scientific education**.
-- 🌱 Always learning and eager to build things that work **from scratch**.
-
----
-
-### 🧰 Technologies & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=typescript,nodejs,cpp,bash,html,css,javascript,git,docker,vscode,linux" />
-</p>
-
----
-
-### 📌 Featured Projects
-
-## Just look at my organizations lmao
-
----
-
 <section>
   <h2>🧩 A Bit More About Me</h2>
 
