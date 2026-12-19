@@ -19,14 +19,6 @@
 
   <p><strong>Favourite Languages:</strong> <span>TypeScript &amp; Python</span></p>
 
-  <h3>Skills:</h3>
-  <ul>
-    <li>Reverse Engineering</li>
-    <li>Android Security</li>
-    <li>Embedded Systems</li>
-    <li>Simulators</li>
-  </ul>
-
   <h3>📫 Contact</h3>
   <p><strong>Email:</strong> <a href="mailto:tizianoluziramos@gmail.com">tizianoluziramos@gmail.com</a></p>
 
